@@ -1,0 +1,9 @@
+# /Qari Mushtaq Madni Nikah khawan & Registrar in Islamabad/
+
+Canonical Origin: https://haseeb-demo.github.io/qari-mushtaq-madni-nikah-khawan-registrar-in-islamabad
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/qari-mushtaq-madni-nikah-khawan-registrar-in-islamabad/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/qari-mushtaq-madni-nikah-khawan-registrar-in-islamabad/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/qari-mushtaq-madni-nikah-khawan-registrar-in-islamabad/robots.txt): Crawler rules and permissions.
